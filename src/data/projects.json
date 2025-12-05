@@ -37,7 +37,7 @@
     "imgSrc": "/projects/portfolio.png",
     "description": "A personal portfolio website to showcase my projects, skills, and experience as a developer, along with a blog section to share my thoughts on technology and programming.",
     "skills": ["HTML", "CSS", "JavaScript", "React"],
-    "demo": "https://portfolio-gules-nine-x63t0hqzse.vercel.app/",
+    "demo": "https://krunalsudrik.vercel.app/",
     "github": "https://github.com/krunalsudrik05/portfolio"
   }
 ]
