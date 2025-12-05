@@ -1,0 +1,35 @@
+[
+  {
+    "title": "KIDS CHARITY WEBSITE",
+    "imgSrc": "/projects/charity.avif",
+    "description": " A charity website dedicated to helping underprivileged children, providing information about our mission, programs, and ways to get involved.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "BOOTSTRAP",
+      "React",
+      "Python",
+      "Django",
+      "MySQL"
+    ],
+    "demo": "https://ngo-cyan.vercel.app/",
+    "github": "https://vercel.com/krunal-sudriks-projects/kids_charity"
+  },
+  {
+    "title": "S8UL WEBSITE",
+    "imgSrc": "/projects/soul.png",
+    "description": "A modern and responsive website for S8UL, an esports organization, showcasing their teams, players, tournaments, and latest news in the gaming world.",
+    "skills": ["HTML", "CSS", "JavaScript", "BOOTSTRAP"],
+    "demo": "https://s8ul-inky.vercel.app/",
+    "github": "https://github.com/krunalsudrik05/Project"
+  },
+  {
+    "title": "STUDENT MANAGEMENT SYSTEM",
+    "imgSrc": "/projects/student.png",
+    "description": "A web-based application to manage student information, including enrollment, attendance, grades, and communication between students, teachers, and administrators.",
+    "skills": ["PHP", "Laravel", "XAMPP", "MySQL", "HTML", "CSS", "JavaScript"],
+    "demo": "#",
+    "github": "https://github.com/krunalsudrik05/project_1"
+  }
+]

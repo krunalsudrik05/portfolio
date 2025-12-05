@@ -1,0 +1,23 @@
+[
+  {
+    "role": "FULL STACK DEVELOPER COURSE",
+    "organization": "Bright Computer Education",
+    "startDate": "MAR 2025",
+    "endDate": "SEP 2025",
+    "imageSrc": "/history/bright.png"
+  },
+  {
+    "role": "INTERNSHIP IN WEB DEVELOPMENT",
+    "organization": "Arth Consultancy Service",
+    "startDate": "FEB 2024",
+    "endDate": "MAY 2024",
+    "imageSrc": "/history/arth.png"
+  },
+  {
+    "role": "INTERNSHIP IN WEB DEVELOPMENT",
+    "organization": "Enlighten Infosystem",
+    "startDate": "AUG 2023",
+    "endDate": "OCT 2023",
+    "imageSrc": "/history/enlighten.png"
+  }
+]

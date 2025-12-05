@@ -1,0 +1,46 @@
+[
+  {
+    "title": "HTML",
+    "imageSrc": "/skills/html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "/skills/css.png"
+  },
+  {
+    "title": "Bootstrap",
+    "imageSrc": "/skills/bootstrap.png"
+  },
+  {
+    "title": "JavaScript",
+    "imageSrc": "/skills/js.png"
+  },
+  {
+    "title": "React",
+    "imageSrc": "/skills/react.png"
+  },
+  {
+    "title": "My SQL",
+    "imageSrc": "/skills/mysql.png"
+  },
+  {
+    "title": "Python",
+    "imageSrc": "/skills/python.png"
+  },
+  {
+    "title": "Django",
+    "imageSrc": "/skills/django.png"
+  },
+  {
+    "title": "PHP",
+    "imageSrc": "/skills/php.png"
+  },
+  {
+    "title": "Laravel",
+    "imageSrc": "/skills/laravel.png"
+  },
+  {
+    "title": "Github",
+    "imageSrc": "/skills/github.png"
+  }
+]
